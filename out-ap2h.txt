@@ -1,0 +1,14 @@
+﻿ 
+<AC2-lst>
+<AC2-lst>display ap all
+Info: This operation may take a few seconds. Please wait for a moment.done.
+Total AP information:
+nor  : normal          [1]
+------------------------------------------------------------------------------------------
+ID   MAC            Name    Group IP           Type            State STA Uptime
+------------------------------------------------------------------------------------------
+1    00e0-fccd-4a10 ap2-lst gok   10.23.100.13 AP5030DN        nor   0   29S
+------------------------------------------------------------------------------------------
+Total: 1
+<AC2-lst>
+<AC2-lst>

@@ -1,0 +1,30 @@
+# 方案C：为两台 VM 追加第二块网卡（provider 业务网）
+# 追加位置：各 .vmx 文件末尾（在 ethernet1.pciSlotNumber = "-1" 之后即可）
+# 注意：必须在虚拟机电源完全关闭后写入，否则 VMware 会用内存中的配置覆盖掉。
+# 同时需要把已有的这一行删除或改掉：
+#   ethernet1.pciSlotNumber = "-1"      <-- 必须删除，否则与下面 ethernet1 冲突
+
+=========================  C:\云计算\1\openEular 22.03 controller.vmx  =========================
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "nat"
+ethernet1.startConnected = "TRUE"
+ethernet1.addressType = "generated"
+ethernet1.allowguestconnectioncontrol = "false"
+
+=========================  C:\云计算\2\openEular-computing.vmx  =========================
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "nat"
+ethernet1.startConnected = "TRUE"
+ethernet1.addressType = "generated"
+ethernet1.allowguestconnectioncontrol = "false"
+
+# 说明：
+# 1) guest 内第二块网卡预计仍命名为 ens34（openEuler + e1000，按 MAC 排序）。
+#    开机后用 ip -br link 确认实际名字，再回填 linuxbridge_agent.ini。
+# 2) 两块网卡都接 NAT(vmnet8)。ens33 退出网桥、专管管理面并配静态 IP；
+#    ens34 交给 Neutron linuxbridge 做 provider:ens34 的 flat 业务网。
+# 3) 若希望业务网完全独立于宿主机 vmnet8，可把 ethernet1.connectionType 改为自定义
+#    VMnet（如 "custom" + ethernet1.name = "VMnet9"），但需先在 Virtual Network Editor
+#    里添加该 VMnet。初版建议先用 nat，验证链路通了再调整。

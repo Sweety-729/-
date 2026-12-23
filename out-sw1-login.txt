@@ -1,0 +1,6 @@
+﻿
+<SW1-lst>display clock
+2026-12-23 11:14:36-08:00
+Wednesday
+Time Zone(China-Standard-Time) : UTC-08:00
+<SW1-lst>

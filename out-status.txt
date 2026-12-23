@@ -1,0 +1,97 @@
+﻿########## PORT 2000 ##########
+
+<AC6605>
+<AC6605>display current-configuration | include sysname
+<AC6605>
+<AC6605>display vlan brief
+U:Up;D:Down;TG:Tagged;UT:Untagged;
+
+VID  Name             Status  Ports                                             
+--------------------------------------------------------------------------------
+1                     enable  UT: GE0/0/1(U) GE0/0/2(U) GE0/0/3(D) GE0/0/4(D)   
+                                  GE0/0/5(D) GE0/0/6(D) GE0/0/7(D) GE0/0/8(D)   
+                                  GE0/0/9(D) GE0/0/10(D) GE0/0/11(D)            
+                                  GE0/0/12(D) GE0/0/13(D) GE0/0/14(D)           
+                                  GE0/0/15(D) GE0/0/16(D) GE0/0/17(D)           
+                                  GE0/0/18(D) GE0/0/19(D) GE0/0/20(D)           
+                                  GE0/0/21(D) GE0/0/22(D) GE0/0/23(D)           
+                                  GE0/0/24(D) XGE0/0/1(D) XGE0/0/2(D)           
+<AC6605>
+<AC6605>
+########## PORT 2001 ##########
+
+<AC6605>
+<AC6605>display current-configuration | include sysname
+<AC6605>
+<AC6605>display vlan brief
+U:Up;D:Down;TG:Tagged;UT:Untagged;
+
+VID  Name             Status  Ports                                             
+--------------------------------------------------------------------------------
+1                     enable  UT: GE0/0/1(U) GE0/0/2(U) GE0/0/3(D) GE0/0/4(D)   
+                                  GE0/0/5(D) GE0/0/6(D) GE0/0/7(D) GE0/0/8(D)   
+                                  GE0/0/9(D) GE0/0/10(D) GE0/0/11(D)            
+                                  GE0/0/12(D) GE0/0/13(D) GE0/0/14(D)           
+                                  GE0/0/15(D) GE0/0/16(D) GE0/0/17(D)           
+                                  GE0/0/18(D) GE0/0/19(D) GE0/0/20(D)           
+                                  GE0/0/21(D) GE0/0/22(D) GE0/0/23(D)           
+                                  GE0/0/24(D) XGE0/0/1(D) XGE0/0/2(D)           
+<AC6605>
+<AC6605>
+########## PORT 2002 ##########
+
+<Huawei>display current-configuration | include sysname
+sysname Huawei
+<Huawei>display vlan brief
+                     ^
+Error: Wrong parameter found at '^' position.
+<Huawei>
+########## PORT 2003 ##########
+
+<Huawei>display current-configuration | include sysname
+sysname Huawei
+<Huawei>display vlan brief
+                     ^
+Error: Wrong parameter found at '^' position.
+<Huawei>
+########## PORT 2004 ##########
+
+<Huawei>
+<Huawei>display current-configuration | include sysname
+<Huawei>
+<Huawei>display vlan brief
+U:Up;D:Down;TG:Tagged;UT:Untagged;
+
+VID  Name             Status  Ports                                             
+--------------------------------------------------------------------------------
+1                     enable  UT: Eth-Trunk0(D) GE0/0/0(U) GE0/0/1(D)           
+                                  Wlan-Bridge0(D) Wlan-Bridge1(D)               
+                                  Wlan-Bridge2(D) Wlan-Bridge3(D)               
+                                  Wlan-Bridge4(D) Wlan-Bridge5(D)               
+                                  Wlan-Bridge6(D) Wlan-Bridge7(D)               
+                                  Wlan-Bridge8(D) Wlan-Bridge9(D)               
+                                  Wlan-Bridge10(D) Wlan-Bridge11(D)             
+                                  Wlan-Bridge12(D) Wlan-Bridge13(D)             
+<Huawei>
+<Huawei>
+########## PORT 2005 ##########
+
+<Huawei>
+<Huawei>display current-configuration | include sysname
+<Huawei>
+<Huawei>display vlan brief
+U:Up;D:Down;TG:Tagged;UT:Untagged;
+
+VID  Name             Status  Ports                                             
+--------------------------------------------------------------------------------
+1                     enable  UT: Eth-Trunk0(D) GE0/0/0(U) GE0/0/1(D)           
+                                  Wlan-Bridge0(D) Wlan-Bridge1(D)               
+                                  Wlan-Bridge2(D) Wlan-Bridge3(D)               
+                                  Wlan-Bridge4(D) Wlan-Bridge5(D)               
+                                  Wlan-Bridge6(D) Wlan-Bridge7(D)               
+                                  Wlan-Bridge8(D) Wlan-Bridge9(D)               
+                                  Wlan-Bridge10(D) Wlan-Bridge11(D)             
+                                  Wlan-Bridge12(D) Wlan-Bridge13(D)             
+<Huawei>
+<Huawei>
+

@@ -1,0 +1,5 @@
+﻿
+<ap2-lst>
+<ap2-lst>display current-configuration | include sysname
+<ap2-lst>
+<ap2-lst>

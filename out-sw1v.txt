@@ -1,0 +1,19 @@
+﻿ 
+<SW1-lst>display vlan brief
+                      ^
+Error: Wrong parameter found at '^' position.
+<SW1-lst>display ip interface brief
+*down: administratively down
+^down: standby
+(l): loopback
+(s): spoofing
+The number of interface that is UP in Physical is 1
+The number of interface that is DOWN in Physical is 2
+The number of interface that is UP in Protocol is 1
+The number of interface that is DOWN in Protocol is 2
+
+Interface                         IP Address/Mask      Physical   Protocol  
+MEth0/0/1                         unassigned           down       down      
+NULL0                             unassigned           up         up(s)     
+Vlanif1                           unassigned           down       down      
+<SW1-lst>

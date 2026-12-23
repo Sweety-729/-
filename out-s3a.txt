@@ -1,0 +1,48 @@
+﻿########## PORT 2000 ##########
+quit
+<AC1-lst>
+<AC1-lst>quit
+
+  Configuration console exit, please press any key to log on
+
+<AC1-lst>
+<AC1-lst>
+<AC1-lst>screen-length 0 temporary
+Error: The type of the included user interface must be VTY.
+<AC1-lst>
+<AC1-lst>display vlan brief
+U:Up;D:Down;TG:Tagged;UT:Untagged;
+
+VID  Name             Status  Ports                                             
+--------------------------------------------------------------------------------
+1                     enable  UT: GE0/0/1(U) GE0/0/2(U) GE0/0/3(D) GE0/0/4(D)   
+                                  GE0/0/5(D) GE0/0/6(D) GE0/0/7(D) GE0/0/8(D)   
+                                  GE0/0/9(D) GE0/0/10(D) GE0/0/11(D)            
+                                  GE0/0/12(D) GE0/0/13(D) GE0/0/14(D)           
+                                  GE0/0/15(D) GE0/0/16(D) GE0/0/17(D)           
+                                  GE0/0/18(D) GE0/0/19(D) GE0/0/20(D)           
+                                  GE0/0/21(D) GE0/0/22(D) GE0/0/23(D)           
+                                  GE0/0/24(D) XGE0/0/1(D) XGE0/0/2(D)           
+100                   enable  TG: GE0/0/1(U) GE0/0/2(U)                         
+101                   enable  TG: GE0/0/2(U) Wlan-Dbss0(U) Wlan-Dbss1(U)        
+<AC1-lst>
+<AC1-lst>display ip interface brief
+*down: administratively down
+^down: standby
+(l): loopback
+(s): spoofing
+(E): E-Trunk down
+The number of interface that is UP in Physical is 3
+The number of interface that is DOWN in Physical is 1
+The number of interface that is UP in Protocol is 3
+The number of interface that is DOWN in Protocol is 1
+
+Interface                         IP Address/Mask      Physical   Protocol  
+MEth0/0/1                         unassigned           down       down      
+NULL0                             unassigned           up         up(s)     
+Vlanif100                         10.23.100.1/24       up         up        
+Vlanif101                         10.23.101.1/24       up         up        
+
+<AC1-lst>
+<AC1-lst>
+

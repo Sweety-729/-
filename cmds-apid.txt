@@ -1,0 +1,2 @@
+display ap all
+display capwap configuration | include source

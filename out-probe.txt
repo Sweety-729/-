@@ -1,0 +1,28 @@
+﻿########## PORT 2000 ##########
+
+<AC6605>
+<AC6605>display version
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.160 (AC6605 V200R007C10SPC300)
+Copyright (C) 2011-2018 HUAWEI TECH CO., LTD
+Huawei AC6605-26-PWR Router uptime is 0 week, 0 day, 0 hour, 2 minutes
+
+MPU 0(Master) : uptime is 0 week, 0 day, 0 hour, 2 minutes
+MPU version information : 
+1. PCB      Version  : H852V26S VER.A
+2. MAB      Version  : 0
+3. Board    Type     : AC6605-26-PWR
+4. BootROM  Version  : 0
+
+PWRCARD I information
+PCB      Version : PWR VER  VER.NC
+PWRCARD II information
+PCB      Version : PWR VER  VER.NC
+<AC6605>
+<AC6605>screen-length 0 temporary
+Error: The type of the included user interface must be VTY.
+<AC6605>
+<AC6605>display current-configuration | include sysname
+<AC6605>
+<AC6605>
+

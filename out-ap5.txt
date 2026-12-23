@@ -1,0 +1,7 @@
+﻿
+Info: You are advised to change the password to ensure security.
+<ap2-lst>display ap all
+                    ^
+Error: Too many parameters found at '^' position.
+<ap2-lst>
+<ap2-lst>

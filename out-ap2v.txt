@@ -1,0 +1,11 @@
+﻿ 
+<ap2-lst>
+<ap2-lst>display version | include AP5030
+                         ^
+Error: Too many parameters found at '^' position.
+<ap2-lst>
+<ap2-lst>display interface GigabitEthernet brief
+                                           ^
+Error: Wrong parameter found at '^' position.
+<ap2-lst>
+<ap2-lst>

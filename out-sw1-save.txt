@@ -1,0 +1,4 @@
+﻿ 
+<SW1-lst>save
+The current configuration will be written to the device.
+Are you sure to continue?[Y/N]

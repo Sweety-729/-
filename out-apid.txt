@@ -1,0 +1,18 @@
+﻿
+<AC1-lst>
+<AC1-lst>display ap all
+Info: This operation may take a few seconds. Please wait for a moment.done.
+Total AP information:
+nor  : normal          [1]
+--------------------------------------------------------------------------------------------
+ID   MAC            Name    Group IP            Type            State STA Uptime
+--------------------------------------------------------------------------------------------
+0    00e0-fcf0-4490 ap1-lst gok   10.23.100.220 AP5030DN        nor   0   13M:10S
+--------------------------------------------------------------------------------------------
+Total: 1
+<AC1-lst>
+<AC1-lst>display capwap configuration | include source
+                                      ^
+Error: Too many parameters found at '^' position.
+<AC1-lst>
+<AC1-lst>

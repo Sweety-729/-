@@ -1,0 +1,2 @@
+display vlan
+display current-configuration interface GigabitEthernet 0/0/1 GigabitEthernet 0/0/2

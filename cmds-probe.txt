@@ -1,0 +1,3 @@
+display version
+screen-length 0 temporary
+display current-configuration | include sysname

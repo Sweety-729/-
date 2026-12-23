@@ -1,0 +1,70 @@
+system-view
+sysname AC1-lst
+vlan batch 100 101
+interface GigabitEthernet 0/0/1
+ port link-type trunk
+ port trunk allow-pass vlan 100
+quit
+interface GigabitEthernet 0/0/2
+ port link-type trunk
+ port trunk allow-pass vlan 100 101
+quit
+interface Vlanif 100
+ ip address 10.23.100.1 255.255.255.0
+quit
+interface Vlanif 101
+ ip address 10.23.101.1 255.255.255.0
+quit
+dhcp enable
+interface Vlanif 100
+ dhcp select interface
+ dhcp server excluded-ip-address 10.23.100.2
+quit
+interface Vlanif 101
+ dhcp select interface
+ dhcp server excluded-ip-address 10.23.101.2
+quit
+capwap source interface Vlanif 100
+wlan
+ ap-group name gok
+ quit
+ regulatory-domain-profile name gok1
+ country-code cn
+ quit
+#5
+y
+ ap-group name gok
+ regulatory-domain-profile gok1
+ quit
+#5
+y
+ ap auth-mode mac-auth
+ ap-id 0 ap-mac 00E0-FCF0-4490
+#3
+y
+ ap-name ap1-lst
+ ap-group gok
+#3
+y
+ quit
+ security-profile name gok
+ security wpa-wpa2 psk pass-phrase a1234567 aes
+ quit
+ ssid-profile name gok
+ ssid gok-student
+ quit
+ vap-profile name gok
+ forward-mode tunnel
+ service-vlan vlan-id 101
+ security-profile gok
+ ssid-profile gok
+ quit
+ ap-group name gok
+ vap-profile gok wlan 1 radio 0
+ vap-profile gok wlan 1 radio 1
+ quit
+ mobility-group name mobility
+ member ip-address 10.23.100.1
+ member ip-address 10.23.100.2
+ quit
+ quit

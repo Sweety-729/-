@@ -1,0 +1,29 @@
+﻿ 
+<SW1-lst>display vlan
+The total number of vlans is : 2
+--------------------------------------------------------------------------------
+U: Up;         D: Down;         TG: Tagged;         UT: Untagged;
+MP: Vlan-mapping;               ST: Vlan-stacking;
+#: ProtocolTransparent-vlan;    *: Management-vlan;
+--------------------------------------------------------------------------------
+
+VID  Type    Ports                                                          
+--------------------------------------------------------------------------------
+1    common  UT:GE0/0/2(D)      GE0/0/3(D)      GE0/0/4(D)      GE0/0/5(D)      
+                GE0/0/6(D)      GE0/0/7(D)      GE0/0/8(D)      GE0/0/9(D)      
+                GE0/0/10(D)     GE0/0/11(D)     GE0/0/12(D)     GE0/0/13(D)     
+                GE0/0/14(D)     GE0/0/15(D)     GE0/0/16(D)     GE0/0/17(D)     
+                GE0/0/18(D)     GE0/0/19(D)     GE0/0/20(D)     GE0/0/21(D)     
+                GE0/0/22(D)     GE0/0/23(D)     GE0/0/24(D)                     
+             TG:GE0/0/1(D)                                                      
+100  common  UT:GE0/0/1(D)                                                      
+             TG:GE0/0/2(D)                                                      
+
+VID  Status  Property      MAC-LRN Statistics Description      
+--------------------------------------------------------------------------------
+1    enable  default       enable  disable    VLAN 0001                         
+100  enable  default       enable  disable    VLAN 0100                         
+<SW1-lst>display current-configuration interface GigabitEthernet 0/0/1 GigabitEt hernet 0/0/2
+                                                                       ^
+Error:Too many parameters found at '^' position.
+<SW1-lst>

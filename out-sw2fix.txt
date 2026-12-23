@@ -1,0 +1,10 @@
+﻿########## PORT 2003 ##########
+
+[SW1-lst]system-view
+         ^
+Error: Unrecognized command found at '^' position.
+[SW1-lst]sysname SW2-lst
+[SW2-lst]
+Dec 23 2026 10:39:05-08:00 SW2-lst DS/4/DATASYNC_CFGCHANGE:OID 1.3.6.1.4.1.2011.5.25.191.3.1 configurations have been changed. The current change number is 11, the change loop count is 0, and the maximum number of records is 4095.quit
+<SW2-lst>
+

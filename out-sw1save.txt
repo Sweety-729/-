@@ -1,0 +1,8 @@
+﻿ 
+<SW1-lst>quit
+User interface con0 is available
+
+
+
+Please Press ENTER.
+

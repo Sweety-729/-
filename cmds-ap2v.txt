@@ -1,0 +1,2 @@
+display version | include AP5030
+display interface GigabitEthernet brief

@@ -1,0 +1,19 @@
+# DSH runtime artifacts
+.dsh-vision-router/
+.memsearch/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Large binary / VM artifacts (keep .vmx.orig as reference, exclude generated)
+*.vmdk
+*.nvram
+*.vmem
+*.log

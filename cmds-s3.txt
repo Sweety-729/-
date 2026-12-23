@@ -1,0 +1,2 @@
+display vlan brief
+display ip interface brief

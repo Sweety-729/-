@@ -1,0 +1,6 @@
+﻿
+Error: Please choose 'YES' or 'NO' first before pressing 'Enter'. [Y/N]:y
+Info: Please input the file name ( *.cfg, *.zip ) [vrpcfg.zip]:
+Dec 23 2026 11:15:12-08:00 SW1-lst %%01CFM/4/SAVE(l)[0]:The user chose Y when deciding whether to save the configuration to the device.quit
+Error: Invalid file name or Invalid extension ( *.cfg, *.zip ).
+<SW1-lst>

@@ -1,0 +1,147 @@
+﻿########## PORT 2001 ##########
+screen-length 0 temporary
+Error: The type of the included user interface must be VTY.
+<AC6605>
+<AC6605>
+<AC6605>
+<AC6605>system-view
+Enter system view, return user view with Ctrl+Z.
+[AC6605]
+[AC6605]sysname AC2-lst
+[AC2-lst]
+[AC2-lst]vlan batch 100 101
+Info: This operation may take a few seconds. Please wait for a moment...done.
+[AC2-lst]
+[AC2-lst]interface GigabitEthernet 0/0/1
+[AC2-lst-GigabitEthernet0/0/1]
+[AC2-lst-GigabitEthernet0/0/1] port link-type trunk
+[AC2-lst-GigabitEthernet0/0/1]
+[AC2-lst-GigabitEthernet0/0/1] port trunk allow-pass vlan 100
+[AC2-lst-GigabitEthernet0/0/1]
+[AC2-lst-GigabitEthernet0/0/1]quit
+[AC2-lst]
+[AC2-lst]interface GigabitEthernet 0/0/2
+[AC2-lst-GigabitEthernet0/0/2]
+[AC2-lst-GigabitEthernet0/0/2] port link-type trunk
+[AC2-lst-GigabitEthernet0/0/2]
+[AC2-lst-GigabitEthernet0/0/2] port trunk allow-pass vlan 100 101
+[AC2-lst-GigabitEthernet0/0/2]
+[AC2-lst-GigabitEthernet0/0/2]
+[AC2-lst-GigabitEthernet0/0/2]quit
+[AC2-lst]
+[AC2-lst]interface Vlanif 100
+[AC2-lst-Vlanif100]
+[AC2-lst-Vlanif100] ip address 10.23.100.2 255.255.255.0
+[AC2-lst-Vlanif100]
+[AC2-lst-Vlanif100]quit
+[AC2-lst]
+[AC2-lst]interface Vlanif 101
+[AC2-lst-Vlanif101]
+[AC2-lst-Vlanif101] ip address 10.23.101.2 255.255.255.0
+[AC2-lst-Vlanif101]
+[AC2-lst-Vlanif101]quit
+[AC2-lst]
+[AC2-lst]capwap source interface Vlanif 100
+[AC2-lst]
+[AC2-lst]wlan
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ap-group name gok
+Info: This operation may take a few seconds. Please wait for a moment.done.
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] regulatory-domain-profile name gok1
+[AC2-lst-wlan-regulate-domain-gok1]
+[AC2-lst-wlan-regulate-domain-gok1] country-code cn
+Info: The current country code is same with the input country code.
+[AC2-lst-wlan-regulate-domain-gok1]
+[AC2-lst-wlan-regulate-domain-gok1] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view]y
+                   ^
+Error: Unrecognized command found at '^' position.
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ap-group name gok
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] regulatory-domain-profile gok1
+Warning: Modifying the country code will clear channel, power and antenna gain configurations of the radio and reset the AP. Continue?[Y/N]:
+Error: Please choose 'YES' or 'NO' first before pressing 'Enter'. [Y/N]:y
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view]y
+                   ^
+Error: Unrecognized command found at '^' position.
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ap auth-mode mac-auth
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ap-id 1 ap-mac 00E0-FCCD-4A10
+[AC2-lst-wlan-ap-1]
+[AC2-lst-wlan-ap-1] y
+                    ^
+Error: Unrecognized command found at '^' position.
+[AC2-lst-wlan-ap-1]
+[AC2-lst-wlan-ap-1] ap-name ap2-lst
+[AC2-lst-wlan-ap-1]
+[AC2-lst-wlan-ap-1] ap-group gok
+Warning: This operation may cause AP reset. If the country code changes, it will clear channel, power and antenna gain configurations of the radio, Whether to continue? [Y/N]:
+Error: Please choose 'YES' or 'NO' first before pressing 'Enter'. [Y/N]:y
+Info: This operation may take a few seconds. Please wait for a moment.. done.
+[AC2-lst-wlan-ap-1]
+[AC2-lst-wlan-ap-1]y
+                   ^
+Error: Unrecognized command found at '^' position.
+[AC2-lst-wlan-ap-1]
+[AC2-lst-wlan-ap-1] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] security-profile name gok
+[AC2-lst-wlan-sec-prof-gok]
+[AC2-lst-wlan-sec-prof-gok] security wpa-wpa2 psk pass-phrase a1234567 aes
+[AC2-lst-wlan-sec-prof-gok]
+[AC2-lst-wlan-sec-prof-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ssid-profile name gok
+[AC2-lst-wlan-ssid-prof-gok]
+[AC2-lst-wlan-ssid-prof-gok] ssid gok-student
+Info: This operation may take a few seconds, please wait.done.
+[AC2-lst-wlan-ssid-prof-gok]
+[AC2-lst-wlan-ssid-prof-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] vap-profile name gok
+[AC2-lst-wlan-vap-prof-gok]
+[AC2-lst-wlan-vap-prof-gok] forward-mode tunnel
+Info: This operation may take a few seconds, please wait.done.
+[AC2-lst-wlan-vap-prof-gok]
+[AC2-lst-wlan-vap-prof-gok] service-vlan vlan-id 101
+Info: This operation may take a few seconds, please wait.done.
+[AC2-lst-wlan-vap-prof-gok]
+[AC2-lst-wlan-vap-prof-gok] security-profile gok
+Info: This operation may take a few seconds, please wait.done.
+[AC2-lst-wlan-vap-prof-gok]
+[AC2-lst-wlan-vap-prof-gok] ssid-profile gok
+Info: This operation may take a few seconds, please wait.done.
+[AC2-lst-wlan-vap-prof-gok]
+[AC2-lst-wlan-vap-prof-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] ap-group name gok
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] vap-profile gok wlan 1 radio 0
+Info: This operation may take a few seconds, please wait...done.
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] vap-profile gok wlan 1 radio 1
+Info: This operation may take a few seconds, please wait...done.
+[AC2-lst-wlan-ap-group-gok]
+[AC2-lst-wlan-ap-group-gok] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] mobility-group name mobility
+[AC2-lst-mc-mg-mobility]
+[AC2-lst-mc-mg-mobility] member ip-address 10.23.100.1
+[AC2-lst-mc-mg-mobility]
+[AC2-lst-mc-mg-mobility] member ip-address 10.23.100.2
+[AC2-lst-mc-mg-mobility]
+[AC2-lst-mc-mg-mobility] quit
+[AC2-lst-wlan-view]
+[AC2-lst-wlan-view] quit
+[AC2-lst]
+[AC2-lst]
+
